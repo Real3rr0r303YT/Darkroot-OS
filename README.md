@@ -146,5 +146,9 @@ assets/                         logo
 Go to **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select branch **main** and folder **/docs**, then save.
 The site will be live at `https://real3rr0r303yt.github.io/Darkroot-OS/`.
 
+## Support
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-3rr0r303YT-D71921?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/3rr0r303YT)
+
 ## License
 GPL-3.0. Darkroot OS is built on Gentoo Linux and is not affiliated with the Gentoo Foundation.
